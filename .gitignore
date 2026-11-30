@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# Секреты и IDE
+.env
+.vscode/
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
